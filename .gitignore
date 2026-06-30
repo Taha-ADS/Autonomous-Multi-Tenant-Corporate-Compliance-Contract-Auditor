@@ -1,0 +1,35 @@
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+.pytest_cache/
+
+# Local Vector DB & Ingested Files
+backend/data/
+*.sqlite
+*.db
+*.log
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+dist/
+.npm
+.yarn
+.pnpm-debug.log*
+npm-debug.log*
+
+# OS / IDEs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.sln
+*.swp
